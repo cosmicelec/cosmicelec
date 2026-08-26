@@ -88,13 +88,6 @@ Network design, configuration, and security assessments for SMEs at CCNA level.
 
 ---
 
-## 📈 GitHub Stats
-
-![Syed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=cosmicelec&show_icons=true&theme=github_dark_dimmed&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cosmicelec&layout=compact&theme=github_dark_dimmed&hide_border=true)
-
----
-
 ## 📬 Contact
 
 | Channel | Link |
