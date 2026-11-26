@@ -93,7 +93,7 @@ Network design, configuration, and security assessments for SMEs at CCNA level.
 | Channel | Link |
 |---|---|
 | 📧 Email | [Nazeefahmed8@gmail.com](mailto:Nazeefahmed8@gmail.com) |
-| 💼 LinkedIn | [linkedin.com/in/syedahmed](https://linkedin.com/in/syedahmed) |
+| 💼 LinkedIn | [linkedin.com/in/syedahmed](https://www.linkedin.com/in/syed-ahmed-nazeef-6695742a1/) |
 | 🐙 GitHub | [github.com/cosmicelec](https://github.com/cosmicelec) |
 | 📞 Phone | +92-335-5506650 |
 
